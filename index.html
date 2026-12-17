@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pitch &amp; Pine — Official Press Kit &amp; Game Showcase | JL Studio</title>
+  <meta name="description" content="Pitch &amp; Pine is a four-season watercolor open-world camping life sim built in Unity 6 URP by solo indie studio JL Studio. Playable vertical slice, trailer, screenshots, and press kit." />
+  <meta property="og:title" content="Pitch &amp; Pine — A Watercolor Open-World Camping Life Sim" />
+  <meta property="og:description" content="Sell a rainbow trout to save for a bike, grill it over camp embers for a friend, or let it slip back into the lake. Built in Unity 6 URP by JL Studio." />
+  <meta property="og:image" content="https://kimdojin.github.io/pitch-and-pine/assets/hero.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://kimdojin.github.io/pitch-and-pine/assets/hero.jpg" />
+  <style>
+    :root {
+      --parchment: #f7f3e9;
+      --paper: #ffffff;
+      --pine-deep: #132c22;
+      --pine: #1e4635;
+      --pine-soft: #2e604a;
+      --gold: #d69c3c;
+      --gold-light: #f3ce7a;
+      --ink: #1b2822;
+      --muted: #58665e;
+      --border: rgba(24, 54, 41, 0.13);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      background: var(--parchment);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    /* HERO — crafted to frame Pitch & Pine key art cleanly at 0px scroll */
+    .hero {
+      position: relative;
+      width: 100%;
+      height: min(92vh, 800px);
+      min-height: 580px;
+      background: #132c22 url("assets/hero.jpg") center 42% / cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(12, 28, 22, 0.42) 0%,
+        rgba(12, 28, 22, 0.06) 36%,
+        rgba(12, 28, 22, 0.12) 60%,
+        rgba(11, 25, 19, 0.88) 100%
+      );
+      pointer-events: none;
+    }
+    .nav {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 20px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #fff9eb;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      text-decoration: none;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-family: "Segoe UI", sans-serif;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: rgba(19, 44, 34, 0.78);
+      border: 1px solid rgba(243, 206, 122, 0.45);
+      color: var(--gold-light);
+    }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: rgba(255, 250, 238, 0.92);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
+    }
+    .nav-links a:hover { color: var(--gold-light); }
+
+    .hero-bottom {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 28px 36px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    .hero-copy { max-width: 720px; color: #fff8ea; }
+    .hero-copy h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 3.8vw, 3.1rem);
+      line-height: 1.12;
+      margin-bottom: 10px;
+      text-shadow: 0 3px 16px rgba(0, 0, 0, 0.55);
+    }
+    .hero-copy p {
+      font-size: 1.06rem;
+      color: rgba(252, 247, 236, 0.94);
+      text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55);
+    }
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+    .btn:hover { transform: translateY(-1px); filter: brightness(1.06); }
+    .btn-primary {
+      background: var(--gold);
+      color: #16231c;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
+    }
+    .btn-secondary {
+      background: rgba(19, 44, 34, 0.82);
+      color: #fff8ea;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+
+    .hero-pills {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(145px, 1fr));
+      gap: 10px;
+    }
+    .stat-box {
+      background: rgba(14, 34, 26, 0.78);
+      border: 1px solid rgba(243, 206, 122, 0.34);
+      border-radius: 12px;
+      padding: 11px 14px;
+      backdrop-filter: blur(6px);
+    }
+    .stat-box .v {
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      line-height: 1.15;
+    }
+    .stat-box .k {
+      font-size: 0.76rem;
+      color: rgba(248, 243, 232, 0.84);
+      margin-top: 3px;
+    }
+
+    /* MAIN LAYOUT */
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 52px 28px 80px;
+    }
+    section { margin-bottom: 64px; }
+    .sec-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--pine-soft);
+      margin-bottom: 6px;
+    }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.65rem, 2.6vw, 2.15rem);
+      color: var(--pine-deep);
+      margin-bottom: 18px;
+      line-height: 1.2;
+    }
+
+    .grid-overview {
+      display: grid;
+      grid-template-columns: 330px 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .grid-overview { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+      box-shadow: 0 6px 24px rgba(19, 44, 34, 0.05);
+    }
+    .facts dl { display: grid; gap: 13px; }
+    .facts dt {
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--pine-soft);
+    }
+    .facts dd {
+      font-size: 0.96rem;
+      color: var(--ink);
+      margin-top: 2px;
+    }
+    .facts a { color: var(--pine); font-weight: 600; word-break: break-word; }
+
+    .prose p { margin-bottom: 14px; font-size: 1.02rem; color: #28362f; }
+    .quote {
+      border-left: 4px solid var(--gold);
+      background: #173327;
+      color: #f7f2e6;
+      padding: 18px 22px;
+      border-radius: 0 12px 12px 0;
+      margin: 20px 0;
+      font-family: Georgia, serif;
+      font-size: 1.08rem;
+      line-height: 1.5;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .feat {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      box-shadow: 0 4px 16px rgba(19, 44, 34, 0.04);
+    }
+    .feat h3 {
+      font-family: Georgia, serif;
+      font-size: 1.1rem;
+      color: var(--pine-deep);
+      margin-bottom: 8px;
+    }
+    .feat p { font-size: 0.94rem; color: var(--muted); }
+
+    /* VIDEO */
+    .video-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #0e1f18;
+      box-shadow: 0 14px 36px rgba(15, 32, 24, 0.18);
+    }
+    .video-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* SCREENSHOTS */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 18px;
+    }
+    .shot {
+      display: block;
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #10211a;
+      box-shadow: 0 8px 24px rgba(16, 32, 24, 0.12);
+      text-decoration: none;
+    }
+    .shot img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .shot:hover img { transform: scale(1.03); }
+    .shot span {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      padding: 10px 14px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: #fff;
+      background: linear-gradient(transparent, rgba(10, 22, 17, 0.84));
+    }
+
+    /* TECH TABLE */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    th {
+      text-align: left;
+      padding: 10px 14px;
+      background: var(--pine-deep);
+      color: #f9f3e4;
+      font-size: 0.84rem;
+      letter-spacing: 0.04em;
+    }
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    tr:nth-child(even) td { background: rgba(24, 54, 41, 0.03); }
+    .pill-gain {
+      display: inline-block;
+      background: #dff2e6;
+      color: #145334;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+    }
+
+    footer {
+      background: var(--pine-deep);
+      color: rgba(247, 243, 233, 0.82);
+      padding: 36px 28px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--gold-light); text-decoration: none; font-weight: 600; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <nav class="nav">
+      <a class="brand" href="#">Pitch &amp; Pine <span class="badge">Official Press Kit</span></a>
+      <div class="nav-links">
+        <a href="#overview">Fact Sheet</a>
+        <a href="#trailer">Trailer</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#tech">Unity 6 Tech</a>
+        <a href="PitchAndPine_PitchDeck_Roadmap.pdf" target="_blank" rel="noopener">Pitch Deck PDF</a>
+      </div>
+    </nav>
+
+    <div class="hero-bottom">
+      <div class="hero-copy">
+        <h1>A Watercolor Open-World Four-Season Camping Life Sim</h1>
+        <p>Sell a rainbow trout to save for a bike, grill it over camp embers for a friend, or let it slip back into the lake — built in <strong>Unity 6 URP</strong> by solo indie studio <strong>JL Studio</strong>.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#trailer">▶ Watch Official Trailer (1080p60)</a>
+          <a class="btn btn-secondary" href="PitchAndPine_PitchDeck_Roadmap.pdf" target="_blank" rel="noopener">📄 Pitch Deck &amp; Roadmap PDF</a>
+          <a class="btn btn-secondary" href="https://drive.google.com/file/d/1xwbWsQd5AwFwCwYMEGOzZow1c5ZXdTAl/view?usp=sharing" target="_blank" rel="noopener">🎮 Playable Demo V26 (Win64)</a>
+        </div>
+      </div>
+
+      <div class="hero-pills">
+        <div class="stat-box">
+          <div class="v">4 km × 4 km</div>
+          <div class="k">Continuous 4-Season Island</div>
+        </div>
+        <div class="stat-box">
+          <div class="v">94–120+ FPS</div>
+          <div class="k">Verified 1080p V26 Build</div>
+        </div>
+        <div class="stat-box">
+          <div class="v">350+ / 1,517</div>
+          <div class="k">Fish Species &amp; Prop Profiles</div>
+        </div>
+        <div class="stat-box">
+          <div class="v">Nov 2027</div>
+          <div class="k">Steam Early Access Target</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="overview">
+      <div class="sec-kicker">01 · Overview &amp; Fact Sheet</div>
+      <h2>One Fish, Three Good Endings</h2>
+      <div class="grid-overview">
+        <aside class="card facts">
+          <dl>
+            <div><dt>Title</dt><dd><strong>Pitch &amp; Pine</strong></dd></div>
+            <div><dt>Developer</dt><dd>JL Studio (Solo Indie · Keunsu Kim)</dd></div>
+            <div><dt>Location</dt><dd>Incheon, Republic of Korea</dd></div>
+            <div><dt>Engine</dt><dd>Unity 6 (6000.5.4f1) · Custom URP</dd></div>
+            <div><dt>Target Release</dt><dd>November 2027 (Steam Early Access)</dd></div>
+            <div><dt>Platforms</dt><dd>Windows PC &amp; Steam Deck</dd></div>
+            <div><dt>Genre</dt><dd>Cozy Four-Season Camping Life Sim</dd></div>
+            <div><dt>Playable Vertical Slice</dt><dd>Build V26 (2.97 GB Win64 ZIP · Live EN/KO across 2,618 strings)</dd></div>
+            <div><dt>Steam Portfolio</dt><dd><a href="https://store.steampowered.com/developer/JLStudio" target="_blank" rel="noopener">store.steampowered.com/developer/JLStudio</a></dd></div>
+            <div><dt>Official YouTube</dt><dd><a href="https://www.youtube.com/@JLStudio_EN" target="_blank" rel="noopener">youtube.com/@JLStudio_EN</a></dd></div>
+            <div><dt>Press / Contact</dt><dd><a href="mailto:famoju21@gmail.com">famoju21@gmail.com</a></dd></div>
+          </dl>
+        </aside>
+
+        <div class="card prose">
+          <p>
+            You’ve spent all afternoon saving for a bicycle. One good trout should do it. Then a friend walks down to the water with a folding chair. In <strong>Pitch &amp; Pine</strong>, the little question of what to do about dinner can change the whole evening.
+          </p>
+          <p>
+            Pitch a bell tent on a sunlit lakeshore, light a campfire, grill your catch on a wooden skewer, follow a mountain river to the village shops, and find your way back by lantern light. Come alone or bring a friend. When the leaves turn, see if you can find that same bend in the river.
+          </p>
+          <div class="quote">
+            “We want players to know a place well enough to miss it. In spring, a gap in the trees lets you watch your float; in autumn, scarlet leaves catch in that exact water; come winter, you walk across the frozen mirror lake and point to the spot from your stove tent.”
+          </div>
+          <p>
+            <strong>Solo Track Record:</strong> JL Studio is a solo independent studio in South Korea with a proven Steam shipping history — including <em>Duil</em> (2025), <em>Slots &amp; Sword &amp; Magic</em> (2026), and <em>Three Kingdoms: Chronicles of Generals Demo</em> (2026). All core world systems, painterly URP shaders, solo gameplay loops, and our Phase 0 authoritative Rust server prototype are already built and verified.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="sec-kicker">02 · Playable Vertical Slice V26</div>
+      <h2>Hands-On Systems Already Playable Today</h2>
+      <div class="features-grid">
+        <div class="feat">
+          <h3>⛺ Tactile Camp Pitching</h3>
+          <p>Pop-open bell stove tents, lanterns, folding chairs, and fire rings across 24 zones. Packed gear and pitched gear stay one canonical inventory item across 1,517 interaction profiles.</p>
+        </div>
+        <div class="feat">
+          <h3>🔥 Live Campfire &amp; Skewer Grilling</h3>
+          <p>Ignite 0-VRAM procedural campfires and roast freshly caught fish on wooden skewers right over the embers — flip, eat/share by the fire, or pack for trade.</p>
+        </div>
+        <div class="feat">
+          <h3>🎣 Shore &amp; Auger Ice Fishing</h3>
+          <p>350 fish species plus Golden Carp with flopping animations, 1–5 star Catch Cards, and [R] catch-and-release. In Winter, drill your own ice-fishing hole with a hand auger.</p>
+        </div>
+        <div class="feat">
+          <h3>⛏️ Rock Mining &amp; Village Trade</h3>
+          <p>Mine shoreline boulders and cliffs with your camp pickaxe for 5 raw minerals, trade with 8 rigged village shopkeepers, or list items on the Camp Auction House.</p>
+        </div>
+        <div class="feat">
+          <h3>🤿 6 Watercolor Underwater Biomes</h3>
+          <p>Walk across warm ivory Pearl Beach (dynamic footprints, crabs, 3D coastal surf, interactive shower), then dive beneath sunlit coral reefs, kelp forests, and freshwater lakes.</p>
+        </div>
+        <div class="feat">
+          <h3>🚐 Vehicles &amp; 10-Type Fireworks</h3>
+          <p>Drive the Camper Van, ride the Retro Scooter, sail the Harbor Yacht, and launch 10-type 0-VRAM procedural fireworks under a starry sky.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="trailer">
+      <div class="sec-kicker">03 · Official In-Game Footage</div>
+      <h2>Official In-Game Trailer (1080p60 · Captured Live in Unity 6)</h2>
+      <div class="video-wrap">
+        <iframe
+          src="https://www.youtube.com/embed/o-kr4OsrgmU?rel=0"
+          title="Pitch &amp; Pine Official In-Game Trailer"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <section id="screenshots">
+      <div class="sec-kicker">04 · High-Resolution Screenshots</div>
+      <h2>Real In-Game Captures (Click Any Image for Full 1080p)</h2>
+      <div class="gallery">
+        <a class="shot" href="assets/spring.jpg" target="_blank" rel="noopener">
+          <img src="assets/spring.jpg" alt="Spring Meadow Camp" loading="lazy" />
+          <span>Spring Meadow Camp — Continuous 4 km × 4 km Open World</span>
+        </a>
+        <a class="shot" href="assets/beach.jpg" target="_blank" rel="noopener">
+          <img src="assets/beach.jpg" alt="Summer Pearl Beach" loading="lazy" />
+          <span>Summer Pearl Beach — 3D Coastal Surf, Ivory Sand, Crabs &amp; Yacht</span>
+        </a>
+        <a class="shot" href="assets/autumn.jpg" target="_blank" rel="noopener">
+          <img src="assets/autumn.jpg" alt="Autumn Lakeshore" loading="lazy" />
+          <span>Autumn Lakeshore — Real-Time Planar Reflections &amp; Seasonal Foliage</span>
+        </a>
+        <a class="shot" href="assets/waterfall.jpg" target="_blank" rel="noopener">
+          <img src="assets/waterfall.jpg" alt="Autumn Waterfall Gorge" loading="lazy" />
+          <span>Autumn Waterfall Gorge — Multi-Ribbon Falls &amp; Triplanar Cliffs</span>
+        </a>
+        <a class="shot" href="assets/winter.jpg" target="_blank" rel="noopener">
+          <img src="assets/winter.jpg" alt="Winter Mirror Ice Camp" loading="lazy" />
+          <span>Winter Mirror-Ice Lake — Stove Tent, Chimney Smoke &amp; Ice Fishing</span>
+        </a>
+        <a class="shot" href="assets/auger.jpg" target="_blank" rel="noopener">
+          <img src="assets/auger.jpg" alt="Hand Auger Ice Drilling" loading="lazy" />
+          <span>Live Ice-Hole Drilling — Drill Anywhere on Solid Winter Ice</span>
+        </a>
+        <a class="shot" href="assets/village.jpg" target="_blank" rel="noopener">
+          <img src="assets/village.jpg" alt="Storybook Village Plaza" loading="lazy" />
+          <span>Village Shops &amp; Plaza — 8 Hero Villagers &amp; 36-Part Modular NPC Kit</span>
+        </a>
+        <a class="shot" href="assets/fireworks.jpg" target="_blank" rel="noopener">
+          <img src="assets/fireworks.jpg" alt="Starry Night Grand Fireworks" loading="lazy" />
+          <span>Starry Night — 10-Type 0-VRAM Procedural Fireworks Finale</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="tech">
+      <div class="sec-kicker">05 · Engineering &amp; Performance</div>
+      <h2>Unity 6 (6000.5.4f1) URP Optimization &amp; Rust Multiplayer Core</h2>
+      <div class="card">
+        <table>
+          <thead>
+            <tr>
+              <th>Heaviest Lakeside 1080p Benchmark (V26 Release Build)</th>
+              <th>Before Optimization</th>
+              <th>After Unity 6 Optimization</th>
+              <th>Measured Gain</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Average Frame Rate (1080p)</td>
+              <td>31.8 FPS</td>
+              <td><strong>93.9–120+ FPS</strong></td>
+              <td><span class="pill-gain">3.0×–3.8×</span></td>
+            </tr>
+            <tr>
+              <td>1% Low Frame Rate</td>
+              <td>22.1 FPS</td>
+              <td><strong>64.6–71.8 FPS</strong></td>
+              <td><span class="pill-gain">3.0×</span></td>
+            </tr>
+            <tr>
+              <td>World Dressing CPU Time</td>
+              <td>8.61 ms</td>
+              <td><strong>0.45–0.55 ms</strong></td>
+              <td><span class="pill-gain">18× faster</span></td>
+            </tr>
+            <tr>
+              <td>Rendered Triangles / SetPass Calls</td>
+              <td>11.29M / 1,875</td>
+              <td><strong>4.75M / 1,084</strong></td>
+              <td><span class="pill-gain">-58% / -42%</span></td>
+            </tr>
+            <tr>
+              <td>Authoritative Rust Server (Phase 0 Local Verification)</td>
+              <td colspan="2">32-bot 15 Hz simulation (<strong>0.3755 ms</strong> median step) · 32-buyer concurrent escrow + 100× replay</td>
+              <td><span class="pill-gain">₩0 lost · 0 dupes</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Pitch &amp; Pine</strong> · Created by <strong>JL Studio</strong> (Keunsu Kim · Incheon, Republic of Korea) · Built in Unity 6 URP</p>
+    <p style="margin-top:8px;">
+      <a href="https://youtu.be/o-kr4OsrgmU" target="_blank" rel="noopener">Official Trailer</a> ·
+      <a href="PitchAndPine_PitchDeck_Roadmap.pdf" target="_blank" rel="noopener">Pitch Deck PDF</a> ·
+      <a href="https://drive.google.com/file/d/1xwbWsQd5AwFwCwYMEGOzZow1c5ZXdTAl/view?usp=sharing" target="_blank" rel="noopener">Playable Demo V26</a> ·
+      <a href="https://store.steampowered.com/developer/JLStudio" target="_blank" rel="noopener">Steam Developer Page</a> ·
+      <a href="mailto:famoju21@gmail.com">famoju21@gmail.com</a>
+    </p>
+  </footer>
+</body>
+</html>
